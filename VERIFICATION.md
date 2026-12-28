@@ -71,3 +71,6 @@ a607b8466d1e1d74dd4c38dd83153c8d9bb1b8f6a263c1ff1baa76f4e67c109f  verifier/verif
 ad44f80442895d6f3de99d66da7d22076090ac3111f51da96cce38bae9385785  trial/TRIAL.md
 ```
 复核命令：`sha256sum -c` 对上表逐文件比对，或 `sha256sum <文件>` 与表中值核对。
+
+## 盲测节
+独立盲测verifier判分20/20 passed exit=0，修复版trial/blind_cryptolib.py。
