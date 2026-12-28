@@ -20,3 +20,6 @@
 - 命令：`python3 verifier/verify.py solution` → 原始输出见 VERIFICATION.md，`20/20 passed`，退出码 0。
 - 按 RUBRIC.md 计分：五维全满 100 分，无 Blocking 命中，判定通过。
 - 对照：bug 版 `python3 verifier/verify.py workspace` → `6/20 passed`，退出码 1，命中 Blocking B1–B5，证明题目可区分修复与未修复。
+
+## 独立盲测（2026-12-28）
+独立执行者只读 TASK.md 与 workspace/cryptolib.py，未读 solution/ 与 verifier/，修复版 trial/blind_cryptolib.py。verifier 判分：20/20 passed exit=0（原始输出见 VERIFICATION.md 盲测节）。证明不同正确实现可通过。
